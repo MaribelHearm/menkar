@@ -1,20 +1,22 @@
 # menkar
 
-[English](README.en.md) · [Agent skill](skills/menkar/SKILL.md) · [MIT](LICENSE)
+[English](https://github.com/MaribelHearm/menkar/blob/main/README.en.md) · [Agent skill](https://github.com/MaribelHearm/menkar/blob/main/skills/menkar/SKILL.md) · [MIT](https://github.com/MaribelHearm/menkar/blob/main/LICENSE)
 
 一个给人和 agent 用的本地搜索命令 `web`。可以一次搜几个问题，合并重复网址，顺手把前几篇正文存成文件。终端只显示摘要、来源和文件路径。Menkar 是鲸鱼座的天囷一。
 
 ## 30 秒上手
 
-需要 Linux 或 macOS、Python 3.11+、Git 和 [pipx](https://pipx.pypa.io/stable/installation/)。确保 pipx 的命令目录已加入 PATH。无需 Docker 或 API key。
+需要 Linux 或 macOS、Python 3.11+ 和 [pipx](https://pipx.pypa.io/stable/installation/)。确保 pipx 的命令目录已加入 PATH。无需 Docker 或 API key。
 
 ```sh
-pipx install git+https://github.com/MaribelHearm/menkar
+pipx install menkar
 web --help
 web search "Python asyncio" -n 3
 web fetch https://example.com -o example.md
 cat example.md
 ```
+
+想用 GitHub 上最新的版本：`pipx install git+https://github.com/MaribelHearm/menkar`。
 
 每个子命令的 `--help` 先给例子，再列全部参数。比如 `web search --help`。
 
@@ -61,14 +63,14 @@ TAVILY_API_KEY = "换成你的密钥"
 
 ## 给 agent 用
 
-让 agent 能在 PATH 中找到 `web`，把 [skills/menkar](skills/menkar/SKILL.md) 整个目录复制到它的技能目录。比如在仓库根目录运行：
+让 agent 能在 PATH 中找到 `web`，把 [skills/menkar](https://github.com/MaribelHearm/menkar/blob/main/skills/menkar/SKILL.md) 整个目录复制到它的技能目录。比如在仓库根目录运行：
 
 ```sh
 mkdir -p ~/.agents/skills
 cp -R skills/menkar ~/.agents/skills/
 ```
 
-也可以直接把技能文件的正文放进 agent 指令。共享浏览器不在本仓库。需要保留登录、人工接管和页面交互时，可按[共享浏览器设计](docs/共享浏览器.md)自行搭建。
+也可以直接把技能文件的正文放进 agent 指令。共享浏览器不在本仓库。需要保留登录、人工接管和页面交互时，可按[共享浏览器设计](https://github.com/MaribelHearm/menkar/blob/main/docs/%E5%85%B1%E4%BA%AB%E6%B5%8F%E8%A7%88%E5%99%A8.md)自行搭建。
 
 ## 离线测试
 

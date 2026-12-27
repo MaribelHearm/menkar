@@ -1,20 +1,22 @@
 # menkar
 
-[中文](README.md) · [Agent skill](skills/menkar/SKILL.md) · [MIT](LICENSE)
+[中文](https://github.com/MaribelHearm/menkar/blob/main/README.md) · [Agent skill](https://github.com/MaribelHearm/menkar/blob/main/skills/menkar/SKILL.md) · [MIT](https://github.com/MaribelHearm/menkar/blob/main/LICENSE)
 
 Run `web` locally to search several queries at once, merge duplicate URLs and save full pages. The terminal shows short previews, sources and file paths. Menkar takes its name from a star in Cetus. CLI help and errors are in Chinese.
 
 ## Quick start
 
-Use Linux or macOS with Python 3.11+, Git and [pipx](https://pipx.pypa.io/stable/installation/) on your PATH. No Docker or API keys required.
+Use Linux or macOS with Python 3.11+ and [pipx](https://pipx.pypa.io/stable/installation/) on your PATH. No Docker or API keys required.
 
 ```sh
-pipx install git+https://github.com/MaribelHearm/menkar
+pipx install menkar
 web --help
 web search "Python asyncio" -n 3
 web fetch https://example.com -o example.md
 cat example.md
 ```
+
+For the latest version from GitHub: `pipx install git+https://github.com/MaribelHearm/menkar`.
 
 Each subcommand's `--help` starts with examples and lists all options. Try `web search --help`.
 
@@ -62,14 +64,14 @@ Configured services can incur charges, including automatic fallbacks and `--read
 
 ## Agents
 
-Ensure the agent can find `web` on PATH. Copy [skills/menkar](skills/menkar/SKILL.md) into its skills directory, for example from a checkout:
+Ensure the agent can find `web` on PATH. Copy [skills/menkar](https://github.com/MaribelHearm/menkar/blob/main/skills/menkar/SKILL.md) into its skills directory, for example from a checkout:
 
 ```sh
 mkdir -p ~/.agents/skills
 cp -R skills/menkar ~/.agents/skills/
 ```
 
-You can also paste the skill body into agent instructions. The shared browser is not included in this repository. If you need logged-in sessions, human handoff and page interaction, build your own by following the [design guide (Chinese)](docs/共享浏览器.md).
+You can also paste the skill body into agent instructions. The shared browser is not included in this repository. If you need logged-in sessions, human handoff and page interaction, build your own by following the [design guide (Chinese)](https://github.com/MaribelHearm/menkar/blob/main/docs/%E5%85%B1%E4%BA%AB%E6%B5%8F%E8%A7%88%E5%99%A8.md).
 
 ## Offline tests
 
