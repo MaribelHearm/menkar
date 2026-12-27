@@ -1,6 +1,6 @@
 # menkar
 
-[中文](https://github.com/MaribelHearm/menkar/blob/main/README.md) · [Agent skill](https://github.com/MaribelHearm/menkar/blob/main/skills/menkar/SKILL.md) · [MIT](https://github.com/MaribelHearm/menkar/blob/main/LICENSE)
+[中文](https://github.com/MaribelHearm/menkar/blob/main/README.md) · [Agent skill](https://github.com/MaribelHearm/menkar/blob/main/skills/menkar/SKILL.md) · [MIT](https://github.com/MaribelHearm/menkar/blob/main/LICENSE) · [PyPI](https://pypi.org/project/menkar/)
 
 Run `web` locally to search several queries at once, merge duplicate URLs and save full pages. The terminal shows short previews, sources and file paths. Menkar takes its name from a star in Cetus. CLI help and errors are in Chinese.
 
@@ -81,3 +81,7 @@ Run from a checkout in a virtual environment. Dependency installation needs netw
 python -m pip install .
 python -m unittest discover -s tests
 ```
+
+## Releasing
+
+For maintainers: bump the version in `pyproject.toml`, commit, then push a `v<version>` tag (for example `git tag -a v0.1.1 -m v0.1.1 && git push origin v0.1.1`). GitHub Actions runs the offline tests and package checks, then publishes to [PyPI](https://pypi.org/project/menkar/).

@@ -1,6 +1,6 @@
 # menkar
 
-[English](https://github.com/MaribelHearm/menkar/blob/main/README.en.md) · [Agent skill](https://github.com/MaribelHearm/menkar/blob/main/skills/menkar/SKILL.md) · [MIT](https://github.com/MaribelHearm/menkar/blob/main/LICENSE)
+[English](https://github.com/MaribelHearm/menkar/blob/main/README.en.md) · [Agent skill](https://github.com/MaribelHearm/menkar/blob/main/skills/menkar/SKILL.md) · [MIT](https://github.com/MaribelHearm/menkar/blob/main/LICENSE) · [PyPI](https://pypi.org/project/menkar/)
 
 一个给人和 agent 用的本地搜索命令 `web`。可以一次搜几个问题，合并重复网址，顺手把前几篇正文存成文件。终端只显示摘要、来源和文件路径。Menkar 是鲸鱼座的天囷一。
 
@@ -80,3 +80,7 @@ cp -R skills/menkar ~/.agents/skills/
 python -m pip install .
 python -m unittest discover -s tests
 ```
+
+## 发布新版本
+
+给维护者：改 `pyproject.toml` 里的版本号，提交后打 `v<版本号>` 标签并推送（比如 `git tag -a v0.1.1 -m v0.1.1 && git push origin v0.1.1`）。GitHub Actions 会先跑离线测试、打包检查，通过后自动发到 [PyPI](https://pypi.org/project/menkar/)。
